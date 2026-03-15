@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Made in India Championship – 3v3 Clash of Clans Tournament. Gather your squad, compete for glory and cash prizes. Register now!">
+  <title>Made in India Championship – 3v3 | Clash of Clans Tournament</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">MIC <span>3v3</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#info">Info</a></li>
+        <li><a href="#prizes">Prizes</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#format">Format</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="hero-bg.png" alt="Clash of Clans Battle Background">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-crown"></i>&nbsp; Clash of Clans Tournament</div>
+      <h1>
+        MADE IN INDIA
+        <span class="highlight">CHAMPIONSHIP – 3v3</span>
+      </h1>
+      <p class="hero-text">Gather your squad and compete for glory and cash prizes.</p>
+      <div class="hero-buttons">
+        <a href="#register" class="btn btn-primary"><i class="fas fa-gamepad"></i> Register Now</a>
+        <a href="#info" class="btn btn-secondary"><i class="fas fa-info-circle"></i> Learn More</a>
+      </div>
+      <div class="countdown">
+        <div class="countdown-label">Tournament Starts In</div>
+        <div class="countdown-timer">
+          <div class="countdown-item">
+            <span class="number" id="countdown-days">--</span>
+            <span class="label">Days</span>
+          </div>
+          <div class="countdown-item">
+            <span class="number" id="countdown-hours">--</span>
+            <span class="label">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="number" id="countdown-minutes">--</span>
+            <span class="label">Mins</span>
+          </div>
+          <div class="countdown-item">
+            <span class="number" id="countdown-seconds">--</span>
+            <span class="label">Secs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOURNAMENT INFO ===== -->
+  <section class="section info-section" id="info">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Tournament Info</h2>
+      <div class="section-divider animate-on-scroll"></div>
+      <div class="info-grid">
+        <div class="info-card animate-on-scroll delay-1">
+          <span class="icon"><i class="fas fa-coins"></i></span>
+          <h3>Entry Fee</h3>
+          <div class="value">₹120</div>
+          <p>Per Team</p>
+        </div>
+        <div class="info-card animate-on-scroll delay-2">
+          <span class="icon"><i class="fas fa-users"></i></span>
+          <h3>Team Size</h3>
+          <div class="value">3–4</div>
+          <p>Min 3 · Max 4 Players</p>
+        </div>
+        <div class="info-card animate-on-scroll delay-3">
+          <span class="icon"><i class="fas fa-shield-halved"></i></span>
+          <h3>Total Slots</h3>
+          <div class="value">12</div>
+          <p>Teams Only</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRIZE POOL ===== -->
+  <section class="section prize-section" id="prizes">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Prize Pool</h2>
+      <div class="section-divider animate-on-scroll"></div>
+      <p class="section-subtitle animate-on-scroll">Compete for glory and cash rewards</p>
+      <div class="prize-grid">
+        <div class="prize-card winner animate-on-scroll delay-1">
+          <span class="trophy">🏆</span>
+          <div class="rank">Winner</div>
+          <div class="amount"><span class="currency">₹</span>800</div>
+        </div>
+        <div class="prize-card runner-up animate-on-scroll delay-2">
+          <span class="trophy">🥈</span>
+          <div class="rank">Runner Up</div>
+          <div class="amount"><span class="currency">₹</span>400</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCHEDULE ===== -->
+  <section class="section schedule-section" id="schedule">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Tournament Schedule</h2>
+      <div class="section-divider animate-on-scroll"></div>
+      <p class="section-subtitle animate-on-scroll">All matches start at 8:00 PM IST</p>
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll delay-1">
+          <div class="round-label">Round 1</div>
+          <div class="date">21 March 2026 (Saturday)</div>
+          <div class="time"><i class="fas fa-clock"></i> 8:00 PM IST</div>
+        </div>
+        <div class="timeline-item animate-on-scroll delay-2">
+          <div class="round-label">Round 2</div>
+          <div class="date">22 March 2026 (Sunday)</div>
+          <div class="time"><i class="fas fa-clock"></i> 8:00 PM IST</div>
+        </div>
+        <div class="timeline-item final animate-on-scroll delay-3">
+          <div class="round-label"><i class="fas fa-fire"></i> Final Round</div>
+          <div class="date">23 March 2026 (Monday)</div>
+          <div class="time"><i class="fas fa-clock"></i> 8:00 PM IST</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOURNAMENT FORMAT ===== -->
+  <section class="section format-section" id="format">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Tournament Format</h2>
+      <div class="section-divider animate-on-scroll"></div>
+      <div class="format-flow animate-on-scroll">
+        <div class="format-stage">
+          <div class="stage-number">Round 1</div>
+          <div class="teams">12 → 6</div>
+          <div class="stage-desc">Teams Qualify</div>
+        </div>
+        <div class="format-arrow"><i class="fas fa-angles-right"></i></div>
+        <div class="format-stage">
+          <div class="stage-number">Round 2</div>
+          <div class="teams">6 → 3</div>
+          <div class="stage-desc">Teams Qualify</div>
+        </div>
+        <div class="format-arrow"><i class="fas fa-angles-right"></i></div>
+        <div class="format-stage">
+          <div class="stage-number">Final Round</div>
+          <div class="teams">3 Clans</div>
+          <div class="stage-desc">Battle for the Crown</div>
+        </div>
+      </div>
+      <div class="format-rules animate-on-scroll">
+        <h3><i class="fas fa-scroll"></i>&nbsp; Winning Criteria</h3>
+        <ul>
+          <li>3 Clans play against each other in the Final Round</li>
+          <li>Winner is decided by most war wins</li>
+          <li>If there is a tie, total clan stars will decide the winner</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REGISTRATION ===== -->
+  <section class="section register-section" id="register">
+    <div class="container">
+      <div class="cta-box animate-on-scroll">
+        <h3><i class="fas fa-sword"></i> Ready to Battle?</h3>
+        <p>Secure your team's spot before all 12 slots are filled. Entry fee: ₹120 per team.</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScNILdde6jN-b1_QPSKt7BM_IOn1y1sFv6l6Vh3LVvrLvoh7w/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fas fa-pen-to-square"></i> Register Your Team
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUNITY ===== -->
+  <section class="section community-section" id="community">
+    <div class="container">
+      <div class="cta-box animate-on-scroll">
+        <h3><i class="fas fa-people-group"></i> Join Our Community</h3>
+        <p>Stay updated with tournament announcements, connect with other players, and never miss a match.</p>
+        <a href="https://chat.whatsapp.com/GrcHw94f0ITJ2AxAy4MgQO" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i> Join WhatsApp Group
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RULES ===== -->
+  <section class="section rules-section" id="rules">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Rules & Fair Play</h2>
+      <div class="section-divider animate-on-scroll"></div>
+      <div class="rules-grid">
+        <div class="rule-card animate-on-scroll delay-1">
+          <span class="rule-icon">⚖️</span>
+          <h3>Fair Play</h3>
+          <p>All players must play fairly. No use of third-party tools, bots, mods, or any form of exploitation. Respect your opponents and the spirit of the game.</p>
+        </div>
+        <div class="rule-card animate-on-scroll delay-2">
+          <span class="rule-icon">👥</span>
+          <h3>Team Requirements</h3>
+          <p>Each team must have a minimum of 3 players and a maximum of 4 players. All team members must be registered before the tournament begins.</p>
+        </div>
+        <div class="rule-card animate-on-scroll delay-3">
+          <span class="rule-icon">🚫</span>
+          <h3>Disqualification</h3>
+          <p>Any team caught cheating, using exploits, or engaging in unsportsmanlike conduct will be immediately disqualified. Decisions by organizers are final.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-brand">Made in India Championship</span>
+      <p>Clash of Clans Community Tournament &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
